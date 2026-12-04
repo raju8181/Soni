@@ -1,0 +1,2 @@
+# Soni
+batch sticker scanner 
